@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "Design rules"
+  ],
+  "repository": "NEXUSWAVE-UI",
+  "modules": [
+    "Colour tokens",
+    "Components",
+    "Eight languages"
+  ],
+  "outputs": [
+    "Studio and web panels"
+  ]
+}
