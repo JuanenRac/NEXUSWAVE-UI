@@ -7,6 +7,12 @@ const texts = {
   offline: "离线",
   noNodes: "尚无节点上报。",
   noServer: "服务器无响应。",
+  chain: "链路",
+  statusOk: "正常",
+  statusDegraded: "降级",
+  statusFault: "故障",
+  statusUnknown: "未知",
+  noChain: "尚无链路上报。",
   language: "语言",
 };
 export default texts;

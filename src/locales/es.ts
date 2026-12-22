@@ -7,6 +7,12 @@ const texts = {
   offline: "Sin conexión",
   noNodes: "Ningún nodo ha informado todavía.",
   noServer: "El servidor no responde.",
+  chain: "Cadena",
+  statusOk: "Correcto",
+  statusDegraded: "Degradado",
+  statusFault: "Fallo",
+  statusUnknown: "Desconocido",
+  noChain: "Ninguna cadena ha informado todavía.",
   language: "Idioma",
 };
 export default texts;
