@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- `NodeCard` and `AlarmList` components, with the ordering of alarms (`sortAlarms`, `severityLabel`) and six new texts in the eight languages; each severity has a symbol and a text. A test checks the contrast of both themes. Host tests only; not seen in a browser.
 - Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
 
 ## [0.0.2] - First release
