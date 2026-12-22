@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- New `ChainView` component: the stages of a signal chain in order, with the overall status of the chain, each state shown with a symbol and a text and not only with colour.
+- Chain view logic (`overallStatus`, `statusLabel`, `stagesFromMessage`); the order of severity, the symbols and the text keys are read from the new `src/chainView.config.json` file.
+- Six new texts (chain, the four statuses and the empty chain) in the eight languages, with styles for the chain stages.
+- Tests of the chain view logic and component, all deterministic and without hardware.
 - The project manifest states its level of evidence (`evidence`: `none`, nothing has been shown to work on a bench or in use) and whether the repository depends on hardware (`hardware_bound`: `false`).
 
 ### Changed

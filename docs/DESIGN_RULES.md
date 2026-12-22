@@ -4,3 +4,4 @@
 - A state is shown with text or shape as well as colour.
 - Every visible text exists in the eight languages.
 - Light and dark themes follow the system.
+- The chain view marks every stage with a symbol and a text (the symbols and the order of severity are in `src/chainView.config.json`) and the border style also changes with the state, so the state never depends on colour alone.

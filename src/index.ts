@@ -2,4 +2,15 @@
 // Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 
 export { StatusBadge } from "./components/StatusBadge";
+export { ChainView } from "./components/ChainView";
+export {
+  isStageStatus,
+  overallStatus,
+  stagesFromMessage,
+  statusLabel,
+  statusSymbol,
+  statusText,
+  type Stage,
+  type StageStatus,
+} from "./chainView";
 export { LANGUAGES, pickLanguage, type Language, type Texts } from "./locales/index";

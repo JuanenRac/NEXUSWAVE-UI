@@ -33,3 +33,8 @@
 body { margin: 0; background: var(--nx-bg); color: var(--nx-text); font-family: system-ui, "Segoe UI", sans-serif; }
 .nx-panel { background: var(--nx-panel); border: 1px solid var(--nx-silver-mid); border-radius: 0.75rem; padding: 1rem; }
 .nx-title { color: var(--nx-accent); margin: 0 0 0.5rem; }
+.nx-chain { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.nx-chain-stage { border-left: 4px solid var(--nx-silver-mid); padding: 0.25rem 0.75rem; }
+.nx-chain-ok { border-left-color: var(--nx-blue-bright); }
+.nx-chain-degraded { border-left-style: dashed; }
+.nx-chain-fault { border-left-style: double; border-left-width: 6px; }

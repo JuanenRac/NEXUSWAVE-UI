@@ -7,6 +7,12 @@ const texts = {
   offline: "Offline",
   noNodes: "No node has reported yet.",
   noServer: "The server does not answer.",
+  chain: "Chain",
+  statusOk: "OK",
+  statusDegraded: "Degraded",
+  statusFault: "Fault",
+  statusUnknown: "Unknown",
+  noChain: "No chain has reported yet.",
   language: "Language",
 };
 export default texts;

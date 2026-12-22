@@ -7,6 +7,12 @@ const texts = {
   offline: "Offline",
   noNodes: "Noch hat sich kein Knoten gemeldet.",
   noServer: "Der Server antwortet nicht.",
+  chain: "Kette",
+  statusOk: "In Ordnung",
+  statusDegraded: "Eingeschränkt",
+  statusFault: "Störung",
+  statusUnknown: "Unbekannt",
+  noChain: "Noch keine Kette hat sich gemeldet.",
   language: "Sprache",
 };
 export default texts;

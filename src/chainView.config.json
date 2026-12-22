@@ -1,0 +1,15 @@
+{
+  "severity": ["ok", "unknown", "degraded", "fault"],
+  "symbols": {
+    "ok": "\u2713",
+    "unknown": "?",
+    "degraded": "\u25b2",
+    "fault": "\u2716"
+  },
+  "textKeys": {
+    "ok": "statusOk",
+    "unknown": "statusUnknown",
+    "degraded": "statusDegraded",
+    "fault": "statusFault"
+  }
+}

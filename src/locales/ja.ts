@@ -7,6 +7,12 @@ const texts = {
   offline: "オフライン",
   noNodes: "まだ報告したノードはありません。",
   noServer: "サーバーが応答しません。",
+  chain: "チェーン",
+  statusOk: "正常",
+  statusDegraded: "低下",
+  statusFault: "障害",
+  statusUnknown: "不明",
+  noChain: "まだ報告したチェーンはありません。",
   language: "言語",
 };
 export default texts;
