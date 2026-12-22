@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Où en est le projet :** la version 0.0.1 est une ébauche. Il existe une structure minimale avec ses tests ; les fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
+**Où en est le projet :** version 0.0.1. Au-delà de l'ébauche, il y a les premières pièces de la chaîne audio, essayées seulement avec des tests automatiques et en simulation ; les autres fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
 
 ## Vue d'ensemble
 
 NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils pour générer, traiter, distribuer, surveiller et contrôler la radiodiffusion FM analogique. Elle travaille en MPX bande de base ; elle ne génère ni n'amplifie de RF.
 
-L'apparence de l'écosystème en code : jetons de couleur blanc, argent et bleu, composants partagés et textes en huit langues, pour Studio et tout panneau web.
+L'apparence de l'écosystème en code : jetons de couleur blanc, argent et bleu, composants partagés et textes en huit langues, pour Studio et tout panneau web. Il propose aussi un composant de vue de chaîne qui montre dans l'ordre les étages d'une chaîne de signal avec l'état global, chaque état avec un symbole et un texte et pas seulement par la couleur, en huit langues ; l'ordre de gravité, les symboles et les clés de texte sont lus dans un fichier de configuration.
 
 ## État du projet
 
@@ -45,8 +45,8 @@ L'apparence de l'écosystème en code : jetons de couleur blanc, argent et bleu,
 
 | Domaine | État | Signification |
 |---|---|---|
-| Logiciel | 🟠 | Ébauche minimale ; les fonctions prévues ne sont pas écrites. |
-| Tests | 🟠 | Les tests ne couvrent que l'ébauche. |
+| Logiciel | 🟠 | Écrit en partie : l'état de la chaîne audio est fait et essayé en simulation ; les autres fonctions prévues ne sont pas écrites. |
+| Tests | 🟠 | Tests automatiques avec des données synthétiques et des doublures ; ni matériel réel, ni vrai broker, ni navigateur. |
 | Matériel | 🔴 | Rien n'a tourné sur du matériel réel. |
 | Documentation | 🟠 | Huit README et premières notes ; elle grandira avec le code. |
 
