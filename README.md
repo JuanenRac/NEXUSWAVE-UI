@@ -39,6 +39,14 @@ NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, proc
 
 The look of the ecosystem in code: white, silver and blue colour tokens, shared components and the texts in eight languages, for Studio and any web panel. It also has a chain view component that shows the stages of a signal chain in order with the overall status, each state shown with a symbol and a text and not only with colour, in the eight languages; the order of severity, the symbols and the text keys are read from a configuration file.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/ui-chain-view.png" alt="The chain view component rendered in a test page, with example stages." width="70%">
+</p>
+
+<p align="center"><em>The chain view component rendered in a test page, with example stages.</em></p>
+
 ## Project status
 
 🟢 Done and verified · 🟡 Works, with known limits · 🟠 Partly done or not verified yet · 🔴 Not done

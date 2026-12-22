@@ -39,6 +39,14 @@ O NEXUSWAVE é uma plataforma modular de nós, subsistemas e ferramentas para ge
 
 O aspeto do ecossistema em código: tokens de cor branco, prata e azul, componentes partilhados e textos em oito idiomas, para o Studio e qualquer painel web. Tem ainda um componente de vista da cadeia que mostra por ordem as etapas de uma cadeia de sinal com o estado global, cada estado com um símbolo e um texto e não só com cor, nos oito idiomas; a ordem de gravidade, os símbolos e as chaves de texto são lidos de um ficheiro de configuração.
 
+## Capturas de ecrã
+
+<p align="center">
+  <img src="docs/screenshots/ui-chain-view.png" alt="O componente de vista da cadeia apresentado numa página de teste, com etapas de exemplo." width="70%">
+</p>
+
+<p align="center"><em>O componente de vista da cadeia apresentado numa página de teste, com etapas de exemplo.</em></p>
+
 ## Estado do projeto
 
 🟢 Feito e verificado · 🟡 Funciona, com limites conhecidos · 🟠 Feito em parte ou por verificar · 🔴 Por fazer
