@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Deterministic tests of the limits and failure paths of the chain view: exact status spelling, order independence and input immutability of the overall status, odd statuses in messages, per-stage status in the view and the status badge.
 - README (eight languages) regenerated from the shared source: the overview now states the chain view component.
 - New `ChainView` component: the stages of a signal chain in order, with the overall status of the chain, each state shown with a symbol and a text and not only with colour.
 - Chain view logic (`overallStatus`, `statusLabel`, `stagesFromMessage`); the order of severity, the symbols and the text keys are read from the new `src/chainView.config.json` file.
