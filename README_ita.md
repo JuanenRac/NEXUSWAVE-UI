@@ -39,6 +39,14 @@ NEXUSWAVE è una piattaforma modulare di nodi, sottosistemi e strumenti per gene
 
 L'aspetto dell'ecosistema in codice: token di colore bianco, argento e blu, componenti condivisi e testi in otto lingue, per Studio e qualsiasi pannello web. Ha anche un componente di vista della catena che mostra in ordine gli stadi di una catena di segnale con lo stato complessivo, ogni stato con un simbolo e un testo e non solo con il colore, nelle otto lingue; l'ordine di gravità, i simboli e le chiavi di testo sono letti da un file di configurazione.
 
+## Schermate
+
+<p align="center">
+  <img src="docs/screenshots/ui-chain-view.png" alt="Il componente di vista della catena in una pagina di prova, con stadi di esempio." width="70%">
+</p>
+
+<p align="center"><em>Il componente di vista della catena in una pagina di prova, con stadi di esempio.</em></p>
+
 ## Stato del progetto
 
 🟢 Fatto e verificato · 🟡 Funziona con limiti noti · 🟠 Parziale o non verificato · 🔴 Non fatto

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
+
 ## [0.0.2] - First release
 
 - Deterministic tests of the limits and failure paths of the chain view: exact status spelling, order independence and input immutability of the overall status, odd statuses in messages, per-stage status in the view and the status badge.
