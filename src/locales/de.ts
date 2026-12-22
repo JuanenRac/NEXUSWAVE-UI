@@ -14,5 +14,11 @@ const texts = {
   statusUnknown: "Unbekannt",
   noChain: "Noch keine Kette hat sich gemeldet.",
   language: "Sprache",
+  alarms: "Alarme",
+  noAlarms: "Kein aktiver Alarm.",
+  severityInfo: "Information",
+  severityWarning: "Warnung",
+  severityCritical: "Kritisch",
+  acknowledged: "Quittiert",
 };
 export default texts;

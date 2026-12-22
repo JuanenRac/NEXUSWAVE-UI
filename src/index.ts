@@ -2,6 +2,9 @@
 // Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 
 export { StatusBadge } from "./components/StatusBadge";
+export { NodeCard } from "./components/NodeCard";
+export { AlarmList } from "./components/AlarmList";
+export { severityLabel, sortAlarms, type Alarm, type AlarmSeverity } from "./alarms";
 export { ChainView } from "./components/ChainView";
 export {
   isStageStatus,

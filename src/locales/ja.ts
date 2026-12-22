@@ -14,5 +14,11 @@ const texts = {
   statusUnknown: "不明",
   noChain: "まだ報告したチェーンはありません。",
   language: "言語",
+  alarms: "アラーム",
+  noAlarms: "アクティブなアラームはありません。",
+  severityInfo: "情報",
+  severityWarning: "警告",
+  severityCritical: "重大",
+  acknowledged: "確認済み",
 };
 export default texts;

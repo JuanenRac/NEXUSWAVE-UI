@@ -14,5 +14,11 @@ const texts = {
   statusUnknown: "Desconocido",
   noChain: "Ninguna cadena ha informado todavía.",
   language: "Idioma",
+  alarms: "Alarmas",
+  noAlarms: "No hay ninguna alarma activa.",
+  severityInfo: "Información",
+  severityWarning: "Aviso",
+  severityCritical: "Crítica",
+  acknowledged: "Reconocida",
 };
 export default texts;

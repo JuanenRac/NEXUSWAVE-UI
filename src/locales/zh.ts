@@ -14,5 +14,11 @@ const texts = {
   statusUnknown: "未知",
   noChain: "尚无链路上报。",
   language: "语言",
+  alarms: "告警",
+  noAlarms: "没有活动的告警。",
+  severityInfo: "信息",
+  severityWarning: "警告",
+  severityCritical: "严重",
+  acknowledged: "已确认",
 };
 export default texts;
