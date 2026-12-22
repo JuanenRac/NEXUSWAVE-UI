@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages) regenerated from the shared source: the overview now states the chain view component.
 - New `ChainView` component: the stages of a signal chain in order, with the overall status of the chain, each state shown with a symbol and a text and not only with colour.
 - Chain view logic (`overallStatus`, `statusLabel`, `stagesFromMessage`); the order of severity, the symbols and the text keys are read from the new `src/chainView.config.json` file.
 - Six new texts (chain, the four statuses and the empty chain) in the eight languages, with styles for the chain stages.
