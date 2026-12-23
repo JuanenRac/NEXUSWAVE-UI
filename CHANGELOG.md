@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
 - README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
 - Shared colour themes: the brand one (white, silver and blue) plus seven more families, dark and light, and two of high contrast, with their selector (`ThemePicker`) and its texts in the eight languages. A test checks the contrast of each.
 - New components: `Panel` and `DisclosurePanel` (regions named by their title), `LoadNotice` and `LanguagePicker` (each language by its own name). `AlarmList` can show since when, what to do and an action for each alarm.
