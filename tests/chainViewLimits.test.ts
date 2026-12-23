@@ -111,7 +111,7 @@ test("the view marks each stage with its own status and the empty chain has no p
 test("the badge shows a different symbol and class for online and offline", () => {
   const on = StatusBadge({ online: true, label: "x" });
   const off = StatusBadge({ online: false, label: "x" });
-  assert.notEqual(on.props.children[0], off.props.children[0]);
+  assert.notEqual(on.props.children[0].props.children, off.props.children[0].props.children);
   assert.match(on.props.className, /nx-badge-on/);
   assert.doesNotMatch(off.props.className, /nx-badge-on/);
 });
