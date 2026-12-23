@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, process, distribute, monitor and control analog FM broadcast. It works with MPX baseband; it does not generate or amplify RF.
 
-The look of the ecosystem in code: white, silver and blue colour tokens, shared components and the texts in eight languages, for Studio and any web panel. It also has a chain view component that shows the stages of a signal chain in order with the overall status, each state shown with a symbol and a text and not only with colour, in the eight languages; the order of severity, the symbols and the text keys are read from a configuration file. It also has a node card and an alarm list, tried only with host tests and not seen in a browser.
+The look of the ecosystem in code: white, silver and blue colour tokens, shared components and the texts in eight languages, for Studio and any web panel. It also has a chain view component that shows the stages of a signal chain in order with the overall status, each state shown with a symbol and a text and not only with colour, in the eight languages; the order of severity, the symbols and the text keys are read from a configuration file. It also has a node card and an alarm list, tried only with host tests and not seen in a browser. It also holds the colour themes shared with Studio (the brand one, seven more families and two of high contrast) and their selector; not tried with a screen reader.
 
 ## Screenshots
 

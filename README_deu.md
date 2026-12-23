@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
 
-Das Erscheinungsbild des Ökosystems als Code: Farbtoken in Weiß, Silber und Blau, gemeinsame Komponenten und Texte in acht Sprachen für Studio und jedes Webpanel. Außerdem gibt es eine Komponente für die Kettenansicht, die die Stufen einer Signalkette der Reihe nach mit dem Gesamtzustand zeigt, jeder Zustand mit Symbol und Text und nicht nur mit Farbe, in den acht Sprachen; die Reihenfolge der Schwere, die Symbole und die Textschlüssel stammen aus einer Konfigurationsdatei. Außerdem gibt es eine Knotenkarte und eine Alarmliste, nur mit Tests am PC erprobt und noch in keinem Browser gesehen.
+Das Erscheinungsbild des Ökosystems als Code: Farbtoken in Weiß, Silber und Blau, gemeinsame Komponenten und Texte in acht Sprachen für Studio und jedes Webpanel. Außerdem gibt es eine Komponente für die Kettenansicht, die die Stufen einer Signalkette der Reihe nach mit dem Gesamtzustand zeigt, jeder Zustand mit Symbol und Text und nicht nur mit Farbe, in den acht Sprachen; die Reihenfolge der Schwere, die Symbole und die Textschlüssel stammen aus einer Konfigurationsdatei. Außerdem gibt es eine Knotenkarte und eine Alarmliste, nur mit Tests am PC erprobt und noch in keinem Browser gesehen. Außerdem enthält es die mit Studio geteilten Farbthemen (das Markenthema, sieben weitere Familien und zwei mit hohem Kontrast) samt Auswahl; mit einem Screenreader nicht erprobt.
 
 ## Bildschirmfotos
 
