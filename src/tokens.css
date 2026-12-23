@@ -1,6 +1,8 @@
 /* NEXUSWAVE-UI - colour tokens before a theme is painted: the brand one, white, silver and blue (src/theme/themes.json). */
 /* Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later. */
 
+@import "./components.css";
+
 :root {
   color-scheme: dark;
   --nx-bg: #020817;
