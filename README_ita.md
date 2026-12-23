@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE è una piattaforma modulare di nodi, sottosistemi e strumenti per generare, elaborare, distribuire, sorvegliare e controllare la radiodiffusione FM analogica. Lavora con MPX in banda base; non genera né amplifica RF.
 
-L'aspetto dell'ecosistema in codice: token di colore bianco, argento e blu, componenti condivisi e testi in otto lingue, per Studio e qualsiasi pannello web. Ha anche un componente di vista della catena che mostra in ordine gli stadi di una catena di segnale con lo stato complessivo, ogni stato con un simbolo e un testo e non solo con il colore, nelle otto lingue; l'ordine di gravità, i simboli e le chiavi di testo sono letti da un file di configurazione.
+L'aspetto dell'ecosistema in codice: token di colore bianco, argento e blu, componenti condivisi e testi in otto lingue, per Studio e qualsiasi pannello web. Ha anche un componente di vista della catena che mostra in ordine gli stadi di una catena di segnale con lo stato complessivo, ogni stato con un simbolo e un testo e non solo con il colore, nelle otto lingue; l'ordine di gravità, i simboli e le chiavi di testo sono letti da un file di configurazione. Ha anche una scheda del nodo e un elenco degli allarmi, provati solo con test su PC e non visti in un browser. Contiene anche i temi colore condivisi con Studio (quello del marchio, altre sette famiglie e due ad alto contrasto) e il loro selettore; non provato con un lettore di schermo.
 
 ## Schermate
 
