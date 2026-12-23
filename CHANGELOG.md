@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
+
 - Tests of what each component puts on screen.
 - Documentation of components, installation and tests (`docs/`), with a test that every exported name is documented.
 
