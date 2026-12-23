@@ -3,6 +3,9 @@
 ## [Unreleased]
 
 - README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
+- Shared colour themes: the brand one (white, silver and blue) plus seven more families, dark and light, and two of high contrast, with their selector (`ThemePicker`) and its texts in the eight languages. A test checks the contrast of each.
+- New components: `Panel` and `DisclosurePanel` (regions named by their title), `LoadNotice` and `LanguagePicker` (each language by its own name). `AlarmList` can show since when, what to do and an action for each alarm.
+- Accessibility: the shapes that go with a state are hidden from screen readers. The colour variables have the names the themes use and the styles of the components are in `src/components.css`. Host tests only; not tried with a screen reader.
 
 - Tests of what each component puts on screen.
 - Documentation of components, installation and tests (`docs/`), with a test that every exported name is documented.

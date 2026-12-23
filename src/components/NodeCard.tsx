@@ -1,7 +1,7 @@
 // NEXUSWAVE-UI - one node: name, role, whether it is online and its state.
 // Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 
-import { statusLabel, type StageStatus } from "../chainView";
+import { statusSymbol, statusText, type StageStatus } from "../chainView";
 import type { Texts } from "../locales/index";
 import { StatusBadge } from "./StatusBadge";
 
@@ -20,7 +20,7 @@ export function NodeCard(props: {
       <h3 className="nx-title">{nodeId}</h3>
       <span>{role}</span>
       <StatusBadge online={online} label={online ? texts.online : texts.offline} />
-      <span>{statusLabel(status, texts)}</span>
+      <span><span aria-hidden="true">{statusSymbol(status)} </span>{statusText(status, texts)}</span>
     </article>
   );
 }

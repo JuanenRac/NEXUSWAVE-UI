@@ -61,7 +61,10 @@ test("the view lists the stages in order and shows the overall status", () => {
   const view = ChainView({ stages: [stage("a", "ok"), stage("b", "fault")], texts: LANGUAGES.en });
   assert.equal(view.props["data-status"], "fault");
   const [heading, list] = view.props.children;
-  assert.match(String(heading.props.children.join("")), /Chain: .* Fault/);
+  // The shape is a hidden span and the text follows it.
+  const [shape, text] = heading.props.children[2].type(heading.props.children[2].props).props.children;
+  assert.equal(shape.props["aria-hidden"], "true");
+  assert.equal(text, "Fault");
   assert.deepEqual(
     list.props.children.map((item: { key: string }) => item.key),
     ["a", "b"],
