@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
+
 ## [0.0.3] - Shared themes, panels and accessibility
 
 - CodeQL workflow: newer pinned version of the CodeQL action.
