@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- More tests: damaged theme choices, language tags of any form and the names of every theme in the eight languages.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 
 ## [0.0.3] - Shared themes, panels and accessibility
