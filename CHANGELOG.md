@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- TypeScript is updated to 7.1.2.
 - More tests: damaged theme choices, language tags of any form and the names of every theme in the eight languages.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 
