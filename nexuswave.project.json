@@ -11,8 +11,8 @@
     "CSS"
   ],
   "deployment_target": "Web browsers",
-  "maturity": "scaffolding",
-  "evidence": "none",
+  "maturity": "functional",
+  "evidence": "simulator",
   "hardware_bound": false,
   "family": "Clients",
   "parent": null,
